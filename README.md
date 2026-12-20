@@ -9,9 +9,11 @@ Each release holds the files the app downloads:
 | `manifest.json` | What to download, with sizes and SHA-256 checksums |
 | `argentina.pmtiles` | Vector map (OpenMapTiles schema, built with Planetiler) |
 | `valhalla_tiles.tar` | Routing graph (built with Valhalla 3.5.1) |
-| `argentina-search.sqlite.gz` | Address and place search, plus speed limits |
+| `argentina-search.sqlite.gz` | Address and place search, plus speed limits and traffic cameras |
 
 Speed limits come from OpenStreetMap tags or, where missing, are estimated from the road type. They can be wrong or out of date: the signs on the road always win.
+
+Red-light and speed cameras come from OpenStreetMap too. Some are missing, and about half have no exact direction on record.
 
 ## License and credits
 
