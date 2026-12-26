@@ -8,10 +8,12 @@ Each release holds the files the app downloads:
 |---|---|
 | `manifest.json` | What to download, with sizes and SHA-256 checksums |
 | `argentina.pmtiles` | Vector map (OpenMapTiles schema, built with Planetiler) |
-| `valhalla_tiles.tar` | Routing graph (built with Valhalla 3.5.1) |
+| `argentina-routing-<date>.tar` | Routing graph (built with Valhalla 3.9.2), with toll roads completed (the manifest names the current one) |
 | `argentina-search-<date>.sqlite.gz` | Address and place search, plus speed limits and traffic cameras (the manifest names the current one) |
 
 Speed limits come from OpenStreetMap tags or, where missing, are estimated from the road type. They can be wrong or out of date: the signs on the road always win.
+
+Toll booths come from OpenStreetMap. Since 2026-12-26, the road around each booth is marked as a toll road, and stations that recently opened or closed are corrected by hand from the operators' notices and the press. Tolls change often in Argentina: some may be missing or out of date.
 
 Red-light and speed cameras come from OpenStreetMap and, since 2026-12-21, from official lists: the City of Buenos Aires, the Province of Buenos Aires (provincial and national routes, not municipal streets) and the national road safety agency (national routes). Some are still missing, and many have no direction on record. In the City, video cameras count as red-light cameras only when they stand next to a signalised crossing.
 
